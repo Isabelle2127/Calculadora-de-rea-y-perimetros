@@ -1,0 +1,30 @@
+name: flutter_application_1
+description: A new Flutter project.
+
+# Versión: name:version+build
+version: 1.0.0+1
+
+# SDK environment
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+# Dependencias del proyecto (nivel raíz)
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # aquí agregas paquetes externos
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+# Configuración específica de flutter (nivel raíz)
+flutter:
+  uses-material-design: true
+
+  # Si quieres agregar assets:
+  # assets:
+  #   - assets/images/
+
